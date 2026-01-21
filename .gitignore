@@ -8,3 +8,7 @@ env/
 logs/
 *.log
 *.zip
+
+# Internal Notes (Local Only)
+DEVELOPER_NOTES.md
+USER_MANUAL.md
